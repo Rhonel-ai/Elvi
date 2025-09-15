@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <title>Elvi La Grace</title>
+
+  <!-- Bootstrap core CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Additional CSS Files -->
+  <link rel="stylesheet" href="assets/css/fontawesome.css">
+  <link rel="stylesheet" href="assets/css/elvi.css">
+  <link rel="stylesheet" href="assets/css/owl.css">
+
+  <style>
+
+    /*  Fond image */
+    body {
+      background: url("assets/images/2.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /*  Centrer le heading au milieu */
+    .main-content {
+      flex: 1; /* prend tout l’espace dispo */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .page-heading {
+      text-align: center;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 12px;
+      padding: 60px;
+    }
+
+    .page-heading h2 {
+      font-size: 42px;
+      font-weight: bold;
+    }
+
+    .navbar {
+      background-color: #1E1E2F; 
+      position: sticky; /* ou fixed */
+      top: 0;
+      z-index: 1030; /* au-dessus du contenu */
+    }
+
+         /* Sous-menus (dropdown) adaptés au thème de la navbar */
+    .navbar .dropdown-menu {
+      background-color: #1E1E2F; /* couleur identique au nav (change selon ta navbar) */
+      border: none; /* optionnel pour retirer la bordure */
+    }
+
+    .navbar .dropdown-menu .dropdown-item {
+      color: #EAEAEA; /* texte en blanc */
+    }
+
+    .navbar .dropdown-menu .dropdown-item:hover {
+      background-color: #ffc107; /* couleur hover qui se marie avec le nav */
+      color: #EAEAEA; /* texte lisible sur hover */
+    }
+
+    /*  Footer collé en bas */
+    footer {
+      background: rgba(0, 0, 0, 0.8);
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      margin-top: auto; /* colle le footer en bas */
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container ">
+            <a class="navbar-brand" href="index.php">
+                <h2>ELvi LA <em>Grace</em></h2>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" 
+                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    
+                    <!-- Home -->
+                    <li class="nav-item active">
+                        <a class="nav-link" href="index.php">Home
+                            <span class="sr-only">(current)</span>
+                        </a>
+                    </li>
+
+                    <!-- Services avec sous-menu -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" 
+                           role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Services
+                        </a>
+                        <div class="dropdown-menu"  aria-labelledby="servicesDropdown">
+                            <a class="dropdown-item" href="#" onclick="soumettre('bureautiques');">Bureautiques</a>
+                            <a class="dropdown-item" href="#" onclick="soumettre('informatiques');">Informatiques</a>
+                            <a class="dropdown-item" href="#" onclick="soumettre('scolaires');">Scolaires</a>
+                        </div>
+                    </li>
+
+                    <!-- Articles avec sous-menu -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="articlesDropdown" 
+                           role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Articles
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="articlesDropdown">
+                            <a class="dropdown-item" href="#" onclick="soumettre('biscuits');">Biscuits</a>
+                            <a class="dropdown-item" href="#" onclick="soumettre('boissons');">Boissons</a>
+                            <a class="dropdown-item" href="#" onclick="soumettre('bonbons');">Bonbons</a>
+                        </div>
+                    </li>
+
+                    <!-- Contact -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+  </header>
+
+  <!-- Main Content (Heading centré) -->
+  <div class="main-content">
+    <div class="page-heading">
+      <h4>Elvi La Grace</h4>
+      <h2>Prenons Contact</h2>
+      <p>Elvi La Grace </p>
+    </div>
+  </div>
+
+  <!-- Footer collé en bas -->
+  <footer>
+    <div class="container">
+      <p>Copyright &copy; 2025 Elvi La Grace Co., Ltd.
+        - Design: <a rel="nofollow noopener" href="https://youtube.com" target="_blank" style="color:#ffc107;"> Elvi La Grace </a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
